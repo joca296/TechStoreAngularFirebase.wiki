@@ -5,4 +5,5 @@ This is a school project aimed to create a consumer electronics store. It's done
 ## External node.js packages used
 
 [Pagination](https://www.npmjs.com/package/ngx-pagination)
+
 [File DropZone](https://www.npmjs.com/package/ngx-dropzone)
