@@ -1,0 +1,1 @@
+When the purchase history page is loaded, a table is displayed showing the purchase history of the user. Each row conatins the id of the puchase, the date when the purchase is completed, the total price and an unordered list of purchased products. The table is paginated using the external pagination npm package (link's in the home page)
