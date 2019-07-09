@@ -11,7 +11,3 @@ Once the form for adding a product to the shopping cart is submitted, the number
 ## Reviews
 
 Product reviews are loaded from the review subcollection of the product. The review contains the user's uid, comment and the date when the review has been submitted. If there are no reviews for a specific product, an alert will be displayed. If the user is logged in, he/she can leave a comment by clicking the "Add review" button. A modal will be shown with a field to write the comment. Once submitted, the comment goes to validation. If the comment field is left empty or if the logged in user has already left a comment on that product, the comment won't be added to the review subcollection and the user is notified. An alert will be displayed if the user has successfully submited a review.
-
-## Known issue
-
-While the product is loading the invalid product ID alert will be shown, but it's removed once the product information has been loaded from the database.
