@@ -17,4 +17,4 @@ The product cards on the main section of the page contains it's product title, c
 
 ## Deleting products
 
-It's done by clicking the "Delete" button on the product card on the home page. The option is only shown when logged in as an administrator.
+It's done by clicking the "Delete" button on the product card on the home page. The option is only shown when logged in as an administrator. The product will be deleted from the Cloud Firestore and it's images are also deleted.
