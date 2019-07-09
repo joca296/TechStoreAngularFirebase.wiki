@@ -1,0 +1,5 @@
+When the page is loaded a table is displayed showing what the user has added to his/her shopping cart. Each table row consists of the product name, unit price, quantity ordered and the unit price multiplied with the quantity. The user can click on the button with the trashcan icon to remove the product from the shopping cart. When removing items from the shopping cart the quantity ordered is restored to the original product.
+
+On the bottom of the table a sum of all prices is shown, alongside with a purchase button. When making a purchase, all items in the shopping cart will be added to the purchase history subcollection of the user. Since this is a school project, no payment logic is implemented.
+
+If the user's shopping cart is empty and when entering the shopping cart page, an alert will be displayed.
