@@ -1,4 +1,4 @@
-Once the landing page is loaded, all products are displayed and paginated using the external paginator (link's in the Home section). Products are automatically updated on changes withoud a need for reloading the page.
+Once the landing page is loaded, all products are displayed and paginated using the external pagination npm package (link's in the Home section). Products are automatically updated on changes withoud a need for reloading the page.
 
 ## Searching products
 
